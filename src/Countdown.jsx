@@ -5,7 +5,7 @@ const split = ms => {
   const s = Math.max(0, Math.floor(ms / 1000));
   return [Math.floor(s / 86400), Math.floor(s / 3600) % 24, Math.floor(s / 60) % 60, s % 60];
 };
-console.assert(split(90061000).join() === "1,1,1,1" && split(-5).join() === "0,0,0,0", "countdown maths is wrong");
+if (import.meta.env.DEV) console.assert(split(90061000).join() === "1,1,1,1" && split(-5).join() === "0,0,0,0", "countdown maths is wrong");
 
 export default function Countdown({ to }) {
   const [now, setNow] = useState(Date.now);

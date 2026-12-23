@@ -1,7 +1,6 @@
 :root{--ink:#3a2814;--soft:#755a36;--gold:#8a5d16;--orange:#e07a1c;--yellow:#f2b22c;--cream:#faf0dc;--sand:#f4e4c3;--dark:#2b1806;
   --serif:"Playfair Display",Georgia,serif;--sans:"Tenor Sans","Gill Sans",Candara,sans-serif}
 *{box-sizing:border-box;margin:0}
-[hidden]{display:none!important}
 body{font:16px/1.65 var(--sans);color:var(--ink);background:var(--cream);text-align:center;overflow-x:hidden}
 body.closed{overflow:hidden}
 h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.2}
@@ -88,6 +87,6 @@ section>.wrap{position:relative;max-width:800px;margin:auto}
 #petals{position:fixed;inset:0;width:100%;height:100%;z-index:30;pointer-events:none}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}
 .reveal.in{opacity:1;transform:none}
-@media(max-width:600px){section{padding:72px 40px}#hero{padding:70px 66px 170px}#hero .heap{height:180px}.toran{height:215px}
+@media(max-width:600px){h1 i,h2 i{display:block;line-height:1}.dot{display:block;height:0;overflow:hidden}section{padding:72px 40px}#hero{padding:70px 66px 170px}#hero .heap{height:180px}.toran{height:215px}
   #cover{padding-top:170px}.line li{padding-right:20px}.line li:nth-child(even){padding-left:20px}.pair{gap:14px}.pair h3{font-size:1.1rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}#petals{display:none}}

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import invite from "./invite.js";
-import { dayNumber, fullDate, mapLink, monthYear, shortDate, timeRange, weekday } from "./format.js";
-import { Names, Reveal, Rule, Section } from "./ui.jsx";
+import { dayNumber, mapLink, monthYear, shortDate, timeRange, weekday } from "./format.js";
+import { Names, Reveal, Rule, Section, WeddingDate } from "./ui.jsx";
 import Countdown from "./Countdown.jsx";
 import Petals from "./Petals.jsx";
 
@@ -16,7 +16,7 @@ function Cover({ open, onOpen }) {
         <p className="caps">A wedding invitation</p>
         <h1><Names /></h1>
         <Rule />
-        <p className="caps">{fullDate(wedding)}</p><br />
+        <p className="caps"><WeddingDate /></p><br />
         <button className="btn" onClick={onOpen}>Open invitation</button>
       </div>
     </div>
@@ -33,7 +33,7 @@ function Mandap() {
         <p className="caps">{invite.welcome}</p><br />
         <h1><Names /></h1>
         <Rule />
-        <p className="caps">{fullDate(wedding)}</p>
+        <p className="caps"><WeddingDate /></p>
       </div>
     </section>
   );
@@ -114,7 +114,7 @@ export default function App() {
 
       <Section look="dark framed" label="The venue" title="Find Your Way">
         <h3>{venue.name}</h3><p>{venue.address}</p><br />
-        <p className="caps">{fullDate(wedding)}</p><br />
+        <p className="caps"><WeddingDate /></p><br />
         <a className="btn" href={mapLink(`${venue.name}, ${venue.address}`)} target="_blank" rel="noopener">Open in Maps</a>
       </Section>
 
