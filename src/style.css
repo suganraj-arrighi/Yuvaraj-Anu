@@ -81,10 +81,11 @@ section>.wrap{position:relative;max-width:800px;margin:auto}
 .card svg{width:104px;height:54px;margin-bottom:12px}
 .card .caps{margin:12px 0;letter-spacing:.14em}
 .card a{display:inline-block;margin-top:10px;padding:10px;color:var(--gold);letter-spacing:.14em;font-size:.85rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(40%,220px),1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .tile{aspect-ratio:3/4;border-radius:10px;overflow:hidden}
 .fam{display:flex;flex-wrap:wrap;gap:44px}.fam>div{flex:1 1 240px}.fam h3{margin:8px 0 14px}
 #petals{position:fixed;inset:0;width:100%;height:100%;z-index:30;pointer-events:none}
+#music{position:fixed;right:16px;bottom:16px;z-index:10;width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--gold);border-radius:50%;background:#fff6e2;color:var(--gold);cursor:pointer}
 .reveal{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}
 .reveal.in{opacity:1;transform:none}
 @media(max-width:600px){h1 i,h2 i{display:block;line-height:1}.dot{display:block;height:0;overflow:hidden}section{padding:72px 40px}#hero{padding:70px 66px 170px}#hero .heap{height:180px}.toran{height:215px}

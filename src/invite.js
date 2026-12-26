@@ -6,9 +6,11 @@ export default {
   wedding: "2027-02-11T09:00:00+05:30",
   weddingEnd: "2027-02-11T10:30:00+05:30",
   welcome: "With joyful hearts, our families request the pleasure of your company",
+  // Starts on "Open invitation". No music while empty
+  music: "music/song.mp3",
   // Photos: put files in the "public/photos" folder, e.g. "photos/groom.jpg"
-  groomPhoto: "",
-  bridePhoto: "",
+  groomPhoto: "photos/groom.jpg",
+  bridePhoto: "photos/bride.jpg",
   // Hidden while empty
   story: [
     { year: "2026", title: "Where it began", text: "We first met at the Guru Sithanandha Swami Temple, and our story began with a blessing." },
@@ -21,7 +23,7 @@ export default {
     { name: "Muhurtham", at: "2027-02-11T09:00:00+05:30", until: "2027-02-11T10:30:00+05:30" }
   ],
   // Hidden while empty. Example: ["photos/1.jpg", "photos/2.jpg"]
-  photos: [],
+  photos: ["photos/1.jpg", "photos/2.jpg", "photos/3.jpg", "photos/4.jpg"],
   families: [
     { side: "Groom's parents", people: ["Sivassangarane Arrighi", "Premavathi"] },
     { side: "Bride's parents", people: ["Rajendran", "Pushpa"] }

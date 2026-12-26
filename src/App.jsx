@@ -3,6 +3,7 @@ import invite from "./invite.js";
 import { dayNumber, mapLink, monthYear, shortDate, timeRange, weekday } from "./format.js";
 import { Names, Reveal, Rule, Section, WeddingDate } from "./ui.jsx";
 import Countdown from "./Countdown.jsx";
+import Music from "./Music.jsx";
 import Petals from "./Petals.jsx";
 
 const { groom, bride, wedding, venue } = invite;
@@ -70,6 +71,7 @@ export default function App() {
 
   return <>
     <Petals />
+    {invite.music && <Music src={invite.music} start={open} />}
     <Cover open={open} onOpen={() => setOpen(true)} />
     <main inert={!open}>
       <Mandap />
@@ -98,7 +100,7 @@ export default function App() {
         <div className="cards">{invite.events.map(e => <EventCard key={e.name} event={e} />)}</div>
       </Section>
 
-      {invite.photos.length > 0 && <Section look="paper" label="In pictures" title="Our Moments">
+      {invite.photos.length > 0 && <Section look="paper" label="Our memories" title="Forever Begins Here">
         <div className="grid">
           {invite.photos.map((src, i) =>
             <Reveal className="tile" key={i}><Photo src={src} alt={`Photo ${i + 1} of the couple`}><i /></Photo></Reveal>)}
